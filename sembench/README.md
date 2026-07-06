@@ -1,6 +1,6 @@
 # large-databases-need-small-open-weight-language-models
 
-Experiment code for the paper [Large Databases Need Small, Open-Weight Language Models](https://arxiv.org/pdf/2606.31808), accepted to the AI for Databases workshop @ VLDB 2026. 
+Experiment code for the paper [*Large Databases Need Small, Open-Weight Language Models*](https://arxiv.org/pdf/2606.31808), accepted to the AI for Databases workshop @ VLDB 2026. 
 Query language implementation can be found in the [blendsql](https://github.com/parkervg/blendsql) library. 
 
 ## Setup 
